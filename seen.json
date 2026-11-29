@@ -133,10 +133,6 @@
   "https://www.theguardian.com/commentisfree/2026/oct/20/helen-haines-political-hate-speech-ntwnfb"
  ],
  "https://www.larepublica.co/rss": [
-  "https://www.larepublica.co/economia/cci-pide-al-estado-priorizar-la-calidad-sobre-el-menor-precio-en-la-contratacion-de-obras-4533008",
-  "https://www.larepublica.co/economia/cci-pide-al-estado-priorizar-la-calidad-sobre-el-menor-precio-en-la-contratacion-de-obras-4533008",
-  "https://www.larepublica.co/finanzas/vurelo-amplia-sus-pagos-a-46-paises-y-entregara-10-000-tarjetas-visa-gratuitas-4533142",
-  "https://www.larepublica.co/finanzas/vurelo-amplia-sus-pagos-a-46-paises-y-entregara-10-000-tarjetas-visa-gratuitas-4533142",
   "https://www.larepublica.co/finanzas/asomicrofinanzas-reporto-una-cartera-de-microcredito-de-28-40-billones-4532942",
   "https://www.larepublica.co/finanzas/asomicrofinanzas-reporto-una-cartera-de-microcredito-de-28-40-billones-4532942",
   "https://www.larepublica.co/finanzas/las-acciones-se-desploman-ante-el-temor-a-la-ia-que-impulsa-compras-de-bonos-del-tesoro-4533172",
@@ -732,7 +728,11 @@
   "https://www.larepublica.co/globoeconomia/rusia-dice-que-no-esta-al-tanto-de-que-venezuela-o-irak-planeen-abandonar-la-opep-4536166",
   "https://www.larepublica.co/globoeconomia/rusia-dice-que-no-esta-al-tanto-de-que-venezuela-o-irak-planeen-abandonar-la-opep-4536166",
   "https://www.larepublica.co/globoeconomia/relatora-de-la-onu-para-palestina-llega-a-mexico-tras-negarsele-la-entrada-en-costa-rica-4536174",
-  "https://www.larepublica.co/globoeconomia/relatora-de-la-onu-para-palestina-llega-a-mexico-tras-negarsele-la-entrada-en-costa-rica-4536174"
+  "https://www.larepublica.co/globoeconomia/relatora-de-la-onu-para-palestina-llega-a-mexico-tras-negarsele-la-entrada-en-costa-rica-4536174",
+  "https://www.larepublica.co/economia/gobierno-reconoce-que-embalses-no-llegaran-a-meta-de-80-para-enfrentar-el-nino-4536190",
+  "https://www.larepublica.co/economia/gobierno-reconoce-que-embalses-no-llegaran-a-meta-de-80-para-enfrentar-el-nino-4536190",
+  "https://www.larepublica.co/globoeconomia/un-fuerte-sismo-de-magnitud-5-0-sacude-hoy-el-area-metropolitana-de-los-angeles-4536216",
+  "https://www.larepublica.co/globoeconomia/un-fuerte-sismo-de-magnitud-5-0-sacude-hoy-el-area-metropolitana-de-los-angeles-4536216"
  ],
  "https://www.elcato.org/rss.xml": [
   "65066 at https://www.elcato.org",
@@ -2633,6 +2633,8 @@
   "CBMicEFVX3lxTE92bmNhSF9vOW9oMVhqQ0dKWXlXT1ZqaE52Tml4czlRcUs4X1puN09lcVh6dHJtMEl4MHRqZ1dKU0xlbWNyNGxjbXY1T3RGZ2RKdzBiR3pfMU1ObkdEalA4dXhZZGtDTGcwQk94SkdzRmY",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE92bmNhSF9vOW9oMVhqQ0dKWXlXT1ZqaE52Tml4czlRcUs4X1puN09lcVh6dHJtMEl4MHRqZ1dKU0xlbWNyNGxjbXY1T3RGZ2RKdzBiR3pfMU1ObkdEalA4dXhZZGtDTGcwQk94SkdzRmY?oc=5",
   "CBMidEFVX3lxTFB4RnRJOHU1cUkxSXJ5dmotWGRGWXdMaGFGOUdxZVlLXzE2ay03cEowcVN1bGZuY2kxYzFnUGROM3ExaTNPQ05KTnRONHhrX2pwTzZuZ3d1Q2N2QVpha1pEalZoUi1VYVB6UUxzODQzRk42cTBR",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4RnRJOHU1cUkxSXJ5dmotWGRGWXdMaGFGOUdxZVlLXzE2ay03cEowcVN1bGZuY2kxYzFnUGROM3ExaTNPQ05KTnRONHhrX2pwTzZuZ3d1Q2N2QVpha1pEalZoUi1VYVB6UUxzODQzRk42cTBR?oc=5"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4RnRJOHU1cUkxSXJ5dmotWGRGWXdMaGFGOUdxZVlLXzE2ay03cEowcVN1bGZuY2kxYzFnUGROM3ExaTNPQ05KTnRONHhrX2pwTzZuZ3d1Q2N2QVpha1pEalZoUi1VYVB6UUxzODQzRk42cTBR?oc=5",
+  "CBMiXkFVX3lxTE5iNlE3WG54czh3ay1pVloxT3hScjViamZGU3VUS0tfZmVkbkprek5JUFdPQ1pWMFJCeElRN1VLaF9LM0RINGdmOTJPUzlDU21ZdUwxOFRmSkhadEdMX2c",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iNlE3WG54czh3ay1pVloxT3hScjViamZGU3VUS0tfZmVkbkprek5JUFdPQ1pWMFJCeElRN1VLaF9LM0RINGdmOTJPUzlDU21ZdUwxOFRmSkhadEdMX2c?oc=5"
  ]
 }
