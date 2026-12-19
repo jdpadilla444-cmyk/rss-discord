@@ -133,16 +133,6 @@
   "https://www.theguardian.com/commentisfree/2026/oct/20/helen-haines-political-hate-speech-ntwnfb"
  ],
  "https://www.larepublica.co/rss": [
-  "https://www.larepublica.co/empresas/comprar-un-computador-costaria-hasta-494-000-mas-con-la-ley-de-rescate-4546916",
-  "https://www.larepublica.co/empresas/comprar-un-computador-costaria-hasta-494-000-mas-con-la-ley-de-rescate-4546916",
-  "https://www.larepublica.co/analisis/luis-fernando-vargas-alzate-536071/lo-que-viene-para-colombia-en-2027-4546700",
-  "https://www.larepublica.co/analisis/luis-fernando-vargas-alzate-536071/lo-que-viene-para-colombia-en-2027-4546700",
-  "https://www.larepublica.co/ocio/los-remolques-campers-para-las-motos-que-permiten-viajar-sin-buscar-alojamiento-4546854",
-  "https://www.larepublica.co/ocio/los-remolques-campers-para-las-motos-que-permiten-viajar-sin-buscar-alojamiento-4546854",
-  "https://www.larepublica.co/empresas/entrevista-con-nayib-neme-arango-presidente-del-grupo-a-quien-hablo-sobre-la-falta-de-competitividad-en-la-industria-colombiana-4544161",
-  "https://www.larepublica.co/empresas/entrevista-con-nayib-neme-arango-presidente-del-grupo-a-quien-hablo-sobre-la-falta-de-competitividad-en-la-industria-colombiana-4544161",
-  "https://www.larepublica.co/especiales/encontremonos-en-bogota/la-apuesta-de-cundinamarca-para-conectarse-con-bogota-y-mejorar-la-movilidad-4546564",
-  "https://www.larepublica.co/especiales/encontremonos-en-bogota/la-apuesta-de-cundinamarca-para-conectarse-con-bogota-y-mejorar-la-movilidad-4546564",
   "https://www.larepublica.co/analisis/hernan-david-perez-3094442/ia-ontologia-y-capa-semantica-4546682",
   "https://www.larepublica.co/analisis/hernan-david-perez-3094442/ia-ontologia-y-capa-semantica-4546682",
   "https://www.larepublica.co/caja-fuerte/el-euro-tomara-vuelo-con-su-nueva-imagen-4546909",
@@ -732,7 +722,17 @@
   "https://www.larepublica.co/economia/moody-s-mantuvo-la-calificacion-de-ecopetrol-en-ba2-pero-sigue-negativa-4550158",
   "https://www.larepublica.co/economia/moody-s-mantuvo-la-calificacion-de-ecopetrol-en-ba2-pero-sigue-negativa-4550158",
   "https://www.larepublica.co/empresas/applus-pidio-ampliar-la-infraestructura-electrica-nacional-4550157",
-  "https://www.larepublica.co/empresas/applus-pidio-ampliar-la-infraestructura-electrica-nacional-4550157"
+  "https://www.larepublica.co/empresas/applus-pidio-ampliar-la-infraestructura-electrica-nacional-4550157",
+  "https://www.larepublica.co/finanzas/las-entidades-financieras-no-pueden-negar-darle-informacion-a-los-clientes-solo-por-reserva-bancaria-4549867",
+  "https://www.larepublica.co/finanzas/las-entidades-financieras-no-pueden-negar-darle-informacion-a-los-clientes-solo-por-reserva-bancaria-4549867",
+  "https://www.larepublica.co/empresas/kfc-invierte-mas-de-4-500-millones-en-su-primer-restaurante-autopollo-en-colombia-4550109",
+  "https://www.larepublica.co/empresas/kfc-invierte-mas-de-4-500-millones-en-su-primer-restaurante-autopollo-en-colombia-4550109",
+  "https://www.larepublica.co/empresas/latam-suma-seis-vuelos-a-pasto-para-el-carnaval-de-negros-y-blancos-de-2027-4550138",
+  "https://www.larepublica.co/empresas/latam-suma-seis-vuelos-a-pasto-para-el-carnaval-de-negros-y-blancos-de-2027-4550138",
+  "https://www.larepublica.co/empresas/nueva-eps-reporta-entrega-de-15-5-millones-de-medicamentos-con-plan-de-choque-4550238",
+  "https://www.larepublica.co/empresas/nueva-eps-reporta-entrega-de-15-5-millones-de-medicamentos-con-plan-de-choque-4550238",
+  "https://www.larepublica.co/finanzas/bvc-y-grupo-bolivar-lideraron-bolsa-local-mientras-internacionales-cerraron-en-positivo-4550230",
+  "https://www.larepublica.co/finanzas/bvc-y-grupo-bolivar-lideraron-bolsa-local-mientras-internacionales-cerraron-en-positivo-4550230"
  ],
  "https://www.elcato.org/rss.xml": [
   "65066 at https://www.elcato.org",
@@ -2085,7 +2085,9 @@
   "https://letraslibres.com/?p=165126",
   "https://letraslibres.com/cultura/carne-asada-y-civilizacion/18/12/2026",
   "https://letraslibres.com/?p=165133",
-  "https://letraslibres.com/politica/primera-navidad-sin-maduro/18/12/2026"
+  "https://letraslibres.com/politica/primera-navidad-sin-maduro/18/12/2026",
+  "https://letraslibres.com/?p=165140",
+  "https://letraslibres.com/literatura/hugo-hiriart-una-bibliografia-comentada/18/12/2026"
  ],
  "https://cerosetenta.uniandes.edu.co/feed/": [
   "https://cerosetenta.uniandes.edu.co/?p=71405",
