@@ -133,12 +133,6 @@
   "https://www.theguardian.com/commentisfree/2026/oct/20/helen-haines-political-hate-speech-ntwnfb"
  ],
  "https://www.larepublica.co/rss": [
-  "https://www.larepublica.co/finanzas/bolsas-de-europa-y-asia-repuntan-en-jornada-marcada-por-tasas-del-bce-y-tecnologia-4549985",
-  "https://www.larepublica.co/finanzas/bolsas-de-europa-y-asia-repuntan-en-jornada-marcada-por-tasas-del-bce-y-tecnologia-4549985",
-  "https://www.larepublica.co/ocio/glenfiddich-completa-su-linea-central-en-colombia-con-el-lanzamiento-de-su-whisky-de-14-anos-4550007",
-  "https://www.larepublica.co/ocio/glenfiddich-completa-su-linea-central-en-colombia-con-el-lanzamiento-de-su-whisky-de-14-anos-4550007",
-  "https://www.larepublica.co/economia/aconauto-rechaza-el-aumento-de-impuestos-a-vehiculos-aprobado-en-el-senado-4550010",
-  "https://www.larepublica.co/economia/aconauto-rechaza-el-aumento-de-impuestos-a-vehiculos-aprobado-en-el-senado-4550010",
   "https://www.larepublica.co/ocio/avianca-y-postobon-llevaron-sus-sabores-a-bordo-de-mas-de-140-vuelos-4550017",
   "https://www.larepublica.co/ocio/avianca-y-postobon-llevaron-sus-sabores-a-bordo-de-mas-de-140-vuelos-4550017",
   "https://www.larepublica.co/ocio/la-santa-fe-lo-hizo-otra-vez-y-el-leon-levanto-su-estrella-numero-11-en-bucaramanga-4550023",
@@ -732,7 +726,13 @@
   "https://www.larepublica.co/economia/varios-puntos-de-bogota-alcanzaron-mas-de-22-grado-centigrados-segun-idiger-4552523",
   "https://www.larepublica.co/economia/varios-puntos-de-bogota-alcanzaron-mas-de-22-grado-centigrados-segun-idiger-4552523",
   "https://www.larepublica.co/globoeconomia/congreso-espanol-saliente-aprueba-la-prorroga-del-impuesto-a-la-banca-y-el-aumento-de-las-pensiones-4552575",
-  "https://www.larepublica.co/globoeconomia/congreso-espanol-saliente-aprueba-la-prorroga-del-impuesto-a-la-banca-y-el-aumento-de-las-pensiones-4552575"
+  "https://www.larepublica.co/globoeconomia/congreso-espanol-saliente-aprueba-la-prorroga-del-impuesto-a-la-banca-y-el-aumento-de-las-pensiones-4552575",
+  "https://www.larepublica.co/finanzas/restricciones-de-chips-a-china-golpean-a-wall-street-y-provocan-caidas-en-bolsas-asiaticas-4552599",
+  "https://www.larepublica.co/finanzas/restricciones-de-chips-a-china-golpean-a-wall-street-y-provocan-caidas-en-bolsas-asiaticas-4552599",
+  "https://www.larepublica.co/finanzas/wompi-cerrara-2026-con-250-billones-movilizados-y-725-millones-de-transacciones-4552475",
+  "https://www.larepublica.co/finanzas/wompi-cerrara-2026-con-250-billones-movilizados-y-725-millones-de-transacciones-4552475",
+  "https://www.larepublica.co/finanzas/ecopetrol-lidera-bolsa-local-mientras-europa-avanza-y-asia-cae-por-temores-a-la-ia-4552657",
+  "https://www.larepublica.co/finanzas/ecopetrol-lidera-bolsa-local-mientras-europa-avanza-y-asia-cae-por-temores-a-la-ia-4552657"
  ],
  "https://www.elcato.org/rss.xml": [
   "65066 at https://www.elcato.org",
@@ -947,7 +947,9 @@
   "65217 at https://www.elcato.org",
   "https://www.elcato.org/vance-se-equivoca-sobre-la-muerte-del-globalismo",
   "65216 at https://www.elcato.org",
-  "https://www.elcato.org/los-videojuegos-violentos-hacen-que-los-ninos-sean-violentos-un-psicologo-analiza-la-evidencia"
+  "https://www.elcato.org/los-videojuegos-violentos-hacen-que-los-ninos-sean-violentos-un-psicologo-analiza-la-evidencia",
+  "65219 at https://www.elcato.org",
+  "https://www.elcato.org/la-pobreza-en-ecuador"
  ],
  "https://letraslibres.com/politica/feed/": [],
  "https://letraslibres.com/historia/feed/": [],
@@ -2949,6 +2951,10 @@
   "CBMiigFBVV95cUxNOVdLQVp1VXhwY282eXYxTVRvcXNjZFZfUU0xUHBYeWtGZmFPMndHcW8tN0pJWWJHdUhOaWo4elQxa25LWjlDdEJXZDdVUGtPQnBOZzJGdi1CbXZUZnRhZnh1NDU3RGotSGRnTk5QdnhDNUNNcDU5eU9mV3BZMGpxVld1c3BLd0w1QVE",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdLQVp1VXhwY282eXYxTVRvcXNjZFZfUU0xUHBYeWtGZmFPMndHcW8tN0pJWWJHdUhOaWo4elQxa25LWjlDdEJXZDdVUGtPQnBOZzJGdi1CbXZUZnRhZnh1NDU3RGotSGRnTk5QdnhDNUNNcDU5eU9mV3BZMGpxVld1c3BLd0w1QVE?oc=5",
   "CBMifkFVX3lxTE40ZVNQdmlmZEZ5ZXlxa1BUY0ROb1FCek1pVF9fMnU2OWRiS2tmb0d3Nm84VWQ4REZTN0YwQjZ4a1J1X0tGV3Q1Smd6MEl0RlRfLUFIT2lCaV9ycmQwQWRwQUlDTW93cG5adWZRMEJNX1JQd1pPQUEzbGZiN21jZw",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE40ZVNQdmlmZEZ5ZXlxa1BUY0ROb1FCek1pVF9fMnU2OWRiS2tmb0d3Nm84VWQ4REZTN0YwQjZ4a1J1X0tGV3Q1Smd6MEl0RlRfLUFIT2lCaV9ycmQwQWRwQUlDTW93cG5adWZRMEJNX1JQd1pPQUEzbGZiN21jZw?oc=5"
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE40ZVNQdmlmZEZ5ZXlxa1BUY0ROb1FCek1pVF9fMnU2OWRiS2tmb0d3Nm84VWQ4REZTN0YwQjZ4a1J1X0tGV3Q1Smd6MEl0RlRfLUFIT2lCaV9ycmQwQWRwQUlDTW93cG5adWZRMEJNX1JQd1pPQUEzbGZiN21jZw?oc=5",
+  "CBMia0FVX3lxTE1UV2dsMTdwOVVxbWdyWDgyNEwyeU1saERDYVJRdXV4TnZnVE5mdnNGMl9SdDFZLVRfcTMzRk1zYlNQQXZPN0hCV3NRaVJkenpuYlRaWENPOGpRZGtHMDNjWUY4ODA3QlBWNldB",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UV2dsMTdwOVVxbWdyWDgyNEwyeU1saERDYVJRdXV4TnZnVE5mdnNGMl9SdDFZLVRfcTMzRk1zYlNQQXZPN0hCV3NRaVJkenpuYlRaWENPOGpRZGtHMDNjWUY4ODA3QlBWNldB?oc=5",
+  "CBMiigFBVV95cUxOcjRobXVxTGd4RXNaN29OTExOTTBRM2tVWjFxU3F5dVBRWUlkX0hrTmFfOEprcGd1bnhfYkVWUUNwd2puX2tmTVdmRDd2X2FUeXJ4TWpuZWdJdWZKeXVDMTZrWWpZWTdWR0Y5ZGFaYVNsVUx1M1F0QW5MdzM3QlJpR0ZpaGtsX2RXTHc",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcjRobXVxTGd4RXNaN29OTExOTTBRM2tVWjFxU3F5dVBRWUlkX0hrTmFfOEprcGd1bnhfYkVWUUNwd2puX2tmTVdmRDd2X2FUeXJ4TWpuZWdJdWZKeXVDMTZrWWpZWTdWR0Y5ZGFaYVNsVUx1M1F0QW5MdzM3QlJpR0ZpaGtsX2RXTHc?oc=5"
  ]
 }
