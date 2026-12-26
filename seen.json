@@ -133,18 +133,6 @@
   "https://www.theguardian.com/commentisfree/2026/oct/20/helen-haines-political-hate-speech-ntwnfb"
  ],
  "https://www.larepublica.co/rss": [
-  "https://www.larepublica.co/especiales/latam-airlines-15-anos-en-colombia/clima-residuos-y-comunidades-la-agenda-verde-de-latam-hacia-la-sostenibilidad-4551620",
-  "https://www.larepublica.co/especiales/latam-airlines-15-anos-en-colombia/clima-residuos-y-comunidades-la-agenda-verde-de-latam-hacia-la-sostenibilidad-4551620",
-  "https://www.larepublica.co/especiales/latam-airlines-15-anos-en-colombia/cabinas-wifi-y-cocina-la-propuesta-de-latam-basada-en-crear-experiencias-4551560",
-  "https://www.larepublica.co/especiales/latam-airlines-15-anos-en-colombia/cabinas-wifi-y-cocina-la-propuesta-de-latam-basada-en-crear-experiencias-4551560",
-  "https://www.larepublica.co/especiales/sostenibilidad-en-la-agenda-empresarial/hibridos-el-puente-de-colombia-hacia-una-movilidad-mas-limpia-y-eficiente-4551771",
-  "https://www.larepublica.co/especiales/sostenibilidad-en-la-agenda-empresarial/hibridos-el-puente-de-colombia-hacia-una-movilidad-mas-limpia-y-eficiente-4551771",
-  "https://www.larepublica.co/especiales/la-cascada-tributaria/hibridos-y-electricos-tendran-cambios-en-sus-beneficios-de-compra-4551866",
-  "https://www.larepublica.co/especiales/la-cascada-tributaria/hibridos-y-electricos-tendran-cambios-en-sus-beneficios-de-compra-4551866",
-  "https://www.larepublica.co/especiales/la-cascada-tributaria/ley-de-rescate-economico-sube-la-carga-tributaria-a-los-juegos-de-suerte-y-azar-4551955",
-  "https://www.larepublica.co/especiales/la-cascada-tributaria/ley-de-rescate-economico-sube-la-carga-tributaria-a-los-juegos-de-suerte-y-azar-4551955",
-  "https://www.larepublica.co/analisis/juan-carlos-sandoval-p-4527837/ley-de-rescate-y-comercio-el-dia-despues-4551832",
-  "https://www.larepublica.co/analisis/juan-carlos-sandoval-p-4527837/ley-de-rescate-y-comercio-el-dia-despues-4551832",
   "https://www.larepublica.co/ocio/insidelr-con-johana-bahamon-directora-de-accion-interna-4551220",
   "https://www.larepublica.co/ocio/insidelr-con-johana-bahamon-directora-de-accion-interna-4551220",
   "https://www.larepublica.co/analisis/pedro-sanchez-4551722/quitarle-la-lena-al-fuego-4551718",
@@ -732,7 +720,19 @@
   "https://www.larepublica.co/globoeconomia/ikea-alerta-por-filtracion-de-datos-de-clientes-tras-ciberataque-a-proveedor-externo-4554614",
   "https://www.larepublica.co/globoeconomia/ikea-alerta-por-filtracion-de-datos-de-clientes-tras-ciberataque-a-proveedor-externo-4554614",
   "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
-  "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628"
+  "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
+  "https://www.larepublica.co/globoeconomia/china-amenaza-con-represalias-si-eeuu-promulga-su-ley-de-control-de-exportaciones-4554651",
+  "https://www.larepublica.co/globoeconomia/china-amenaza-con-represalias-si-eeuu-promulga-su-ley-de-control-de-exportaciones-4554651",
+  "https://www.larepublica.co/analisis/ramiro-santa-513971/que-piedra-4554655",
+  "https://www.larepublica.co/analisis/ramiro-santa-513971/que-piedra-4554655",
+  "https://www.larepublica.co/ocio/las-peliculas-de-clint-eastwood-que-puede-ver-hoy-streaming-4554654",
+  "https://www.larepublica.co/ocio/las-peliculas-de-clint-eastwood-que-puede-ver-hoy-streaming-4554654",
+  "https://www.larepublica.co/globoeconomia/estados-unidos-restringio-por-24-horas-el-trafico-aereo-hacia-miami-en-medio-de-tensiones-con-cuba-4554663",
+  "https://www.larepublica.co/globoeconomia/estados-unidos-restringio-por-24-horas-el-trafico-aereo-hacia-miami-en-medio-de-tensiones-con-cuba-4554663",
+  "https://www.larepublica.co/globoeconomia/empresas-de-apuestas-sin-licencia-no-podran-patrocinar-a-clubes-de-la-premier-league-desde-agosto-4554668",
+  "https://www.larepublica.co/globoeconomia/empresas-de-apuestas-sin-licencia-no-podran-patrocinar-a-clubes-de-la-premier-league-desde-agosto-4554668",
+  "https://www.larepublica.co/globoeconomia/petroecuador-declara-fuerza-mayor-y-detiene-operaciones-en-su-refineria-mas-grande-por-fuertes-lluvias-4554671",
+  "https://www.larepublica.co/globoeconomia/petroecuador-declara-fuerza-mayor-y-detiene-operaciones-en-su-refineria-mas-grande-por-fuertes-lluvias-4554671"
  ],
  "https://www.elcato.org/rss.xml": [
   "65066 at https://www.elcato.org",
@@ -2381,7 +2381,9 @@
   "https://cerosetenta.uniandes.edu.co/?p=74184",
   "https://cerosetenta.uniandes.edu.co/el-fin-de-la-fabrica-de-ninos-trans-un-evento-transfobico-disfrazado-de-conferencia",
   "https://cerosetenta.uniandes.edu.co/?p=74220",
-  "https://cerosetenta.uniandes.edu.co/carta-a-papito-lindo-2026-navidad-omar-rincon"
+  "https://cerosetenta.uniandes.edu.co/carta-a-papito-lindo-2026-navidad-omar-rincon",
+  "https://cerosetenta.uniandes.edu.co/?p=74142",
+  "https://cerosetenta.uniandes.edu.co/para-leer-o-para-mirar-los-libros-son-hoy-el-accesorio-mas-deseado"
  ],
  "https://news.google.com/rss/search?q=site:nuso.org&hl=es-419&gl=CO&ceid=CO:es-419": [
   "CBMifkFVX3lxTFA3cmF4UFY2RVhiaEUtWlJDWWtvcXp5aHZJNkVUc2prdnJtNi1xY2Y0enAxbVFHOU5Ra3NqbTBTX3NUWWE5bFMwUVF2NmRWV2I4SHFCQW8xc19KZlBFUDBGaHlaSnI3eGtyZFZBTVBWSVF3NU1SbXlzTkdfd3laZw",
